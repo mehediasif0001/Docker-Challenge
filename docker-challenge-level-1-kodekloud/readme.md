@@ -41,3 +41,27 @@ systemctl enable docker  # for alawys start after booting
 <img width="664" height="631" alt="image" src="https://github.com/user-attachments/assets/0b9b4f1f-892d-4f00-818b-8461f0396033" />
 
 
+# task : Deploy Nginx Container on Application Server
+
+task:
+
+<img width="875" height="253" alt="image" src="https://github.com/user-attachments/assets/82f5d906-0ef5-431f-b5eb-493be3d3b3c5" />
+
+solution: 
+
+<img width="1083" height="337" alt="image" src="https://github.com/user-attachments/assets/d593b874-ca2e-4aa5-9dba-4282a7dc061e" />
+
+
+
+`` docker run -itd -p<hostport>:<cont port> --name <cont name > <image name> ``  
+
+``docker ps``
+
+
+<img width="1244" height="447" alt="image" src="https://github.com/user-attachments/assets/f8a186b5-92af-446c-852b-6293c906e7c9" />
+<img width="932" height="315" alt="image" src="https://github.com/user-attachments/assets/2b9317e2-65d0-4a38-9a34-bb2d5b15d603" />
+
+
+
+
+
